@@ -1,0 +1,7 @@
+{
+  "name": "elijah/rich-ricasso-spa",
+  "description": "Rich Ricasso SPA (Vue + Vuetify) with PHP REST API and Stripe",
+  "require": {
+    "stripe/stripe-php": "^16.0"
+  }
+}
